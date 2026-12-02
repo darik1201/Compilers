@@ -420,7 +420,7 @@ namespace DLang {
             if (left is long x && right is long y) {
                 switch (node.Text) {
                     case "+": 
-                        return x + x;
+                        return x + y;
                     case "-": 
                         return x - y;
                     case "*": 
