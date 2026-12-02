@@ -1,0 +1,65 @@
+namespace DLang
+{
+    public enum TokenType
+    {
+        Var,
+        If,
+        Then,
+        Else,
+        End,
+        While,
+        For,
+        In,
+        Loop,
+        Exit,
+        Return,
+        Print,
+        Func,
+        Is,
+        And,
+        Or,
+        Xor,
+        Not,
+        True,
+        False,
+        None,
+
+        IntType,
+        RealType,
+        BoolType,
+        StringType,
+
+        Assign,        
+        Plus,          
+        Minus,         
+        Star,          
+        Slash,         
+        Less,          
+        LessEqual,     
+        Greater,       
+        GreaterEqual,  
+        Equal,         
+        NotEqual,      
+        Arrow,         
+        Range,        
+
+        Dot,           
+        Comma,         
+        Semicolon,    
+        LeftParen,     
+        RightParen,    
+        LeftBracket, 
+        RightBracket,  
+        LeftBrace,     
+        RightBrace,   
+
+        IntegerLiteral,
+        RealLiteral,
+        StringLiteral,
+        Identifier,
+
+        NewLine,       
+        EndOfFile,
+        Error
+    }
+}
